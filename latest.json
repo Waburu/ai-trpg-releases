@@ -82,12 +82,12 @@
   ],
   "patch": {
     "base": "0.1.5",
-    "n": 20,
-    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p20.pck",
-    "sha256": "03b7dfbdf6ec7cc0ae995906a710c61b5290a515a35356e8c096344c9462e2d3",
-    "sig": "GLNKWbUSyNzI4sZa9P+zOTaAvWKGAnXkx13rvMUyt0Yx+xg4v5iS+nXVIT7OLloch1HBIrem26mYJIdXoH7k3fJO7WzF3CpJcpJYMZYFeCaNlAtw4SwdpLotbMEdf73vjimlhD4COMazSnAfxar/JrZ9oFNnZ7n8quksfkZ8XnpiB6KTXRy2YcXf2TEnltmxpX4C21fiGfZ0NG7P3papb7tlbZUVco8XmM+JGFa4CBz755ayrK/IU/uAdayMaUg9s9eNoAA/jjeBCwGvVNeDWrrW023mgNIHUb1n4PMFpWTz30Ixt0MANuwfG9uPkZMnx0rOWJpTkXJ5BLEhnbcsdA==",
-    "size": 3505824,
-    "notes": "- 서술 모델이 참고로 받은 인물을 모두 장면에 끌어들이던 문제를 줄였어요(특히 제미니). 이미 장면에 있거나 장면이 실제로 부르는 인물만 나와요.",
-    "published_at": "2026-11-26"
+    "n": 21,
+    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p21.pck",
+    "sha256": "689e96b0df6dd3819a643bb2af5426a5a942cc974d9dc65dd156041db76dcd45",
+    "sig": "iHkPjySR4u0ZY9Gh4GOFBqhIegzEMxPKDmVgN+drDOiYiATHlAtwmh4vfJlQVMgFFz25a4O+1H57b2frITtGd4uGgPCDPPyk/a3ojuZ27RjS+Cj4S66nu+qqsoSTEo7dU0SWNsjkXdMTQzAyRmI19G9ZcLMwnG/VRhB9NShTLxN4QXWjI61aIp4pOKUyC5yyqU1AqiQlWHN9qC3cIgpHKt2LRP2uXTUkWuZI2B1zOkwHwATB8xm8jK3er6PfnT3Lh80rdRF3hIP7zbL8NLPGKNcJrp3SgyNOCwwgm0B0oOVySmTXAzTOSi+P/2eQihABdbF6U6wwr1yf4s82mk58ww==",
+    "size": 3518272,
+    "notes": "- 인물 화면의 기억 칸은 이제 정리 때마다 새 일을 한 줄씩 덧붙여요(최근 다섯 줄). 앞의 글이 엉뚱한 해설로 덮이지 않고, 품삯이나 표정 묘사 같은 것은 넣지 않아요.\n- 지난 이야기 기록에 돈, 물건, 약속, 빚을 적지 않아요. 그런 것은 소지금, 소지품, 목표, 달력이 따로 적어요.\n- 서술 모델에게 인물의 속마음과 드러난 감정을 보내지 않아요. 한 턴의 해석이 오래 남아 인물이 시트와 다르게 흔들리던 것을 줄였어요.\n- 인물끼리의 관계가 중간에 잘려 보이던 것을 고쳤어요.\n- 날씨가 바뀌어도 대화 한가운데에 억지로 끼워 넣지 않아요.",
+    "published_at": "2026-11-29"
   }
 }
