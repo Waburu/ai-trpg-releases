@@ -36,12 +36,12 @@
       "id": "northern-march",
       "name": "북부 변경령",
       "description": "마물의 고개를 지키는 변경백의 영지와 욕망",
-      "version": "11.28.3",
-      "rev": 1795792118,
-      "size": 1387563,
+      "version": "11.29.2",
+      "rev": 1795937047,
+      "size": 1388119,
       "characters": 27,
-      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/976f70cb81d32894d8fab6e2e9536612cca84fb9/packs/northern-march.json",
-      "notes": "북부 변경령 11.28.3\n- 열두 달 모두 즐기고 노는 기념일이 생겼어요. 썰매 경주, 꿀과자, 꽃불 밤, 물놀이, 첫 술통, 가면 밤, 등불 밤 등.\n- 펜힐 행사: 해마다 꼭 가야 하는 유인석 봉헌(8월 1일)과 골라서 가는 봄 무도회, 왕궁 마상 대회, 즉위 기념일 왕궁 연회. 수도는 암투와 타락의 무대예요.",
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/d95504db07d5c0f2c2334caf106fc3ccbb37e271/packs/northern-march.json",
+      "notes": "북부 변경령 11.29\n- 버턴과 아자젤의 말투를 갈랐어요. 버턴은 격식 갖춘 하십시오체, 아자젤은 해요체이고, 집사가 요리장의 윗사람이에요.\n- 이브, 아냐, 카시안, 로웨나도 말투를 더 또렷하게 했어요.\n- 핀은 영주에게 대놓고 도전하거나 결투를 청하지 않아요. 핀과 아냐의 사투리를 뺐어요.\n- 평민과 병사가 영주를 품평할 수는 있어도 대놓고 요구하거나 강요하지는 않아요.",
       "min_app": "0.1.5"
     },
     {
