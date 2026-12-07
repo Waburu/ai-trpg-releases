@@ -21,6 +21,18 @@
       "min_app": "0.1.4"
     },
     {
+      "id": "guild-voyage",
+      "name": "길드, 항해, 판타지",
+      "description": "해적 황금기, 세 도시와 바다의 길드",
+      "version": "12.07",
+      "rev": 1796639751,
+      "size": 392757,
+      "characters": 20,
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/a496748b1323a2bb6733db30154d7c719c624d11/packs/guild-voyage.json",
+      "notes": "새 월드: 길드, 항해, 판타지\n중심해를 둘러싼 세 도시(케센부르크·칼레바르·드라이젠)와 숨은 해적 섬, 해적의 황금기. 배를 몰고 길드를 세우거나 들어가 명성과 공포를 쌓습니다. 인물 20명, 철마다 열리는 축제와 기념일, 중심해 해도 지도.",
+      "min_app": "0.1.5"
+    },
+    {
       "id": "kyrios",
       "name": "키리오스 수도원",
       "description": "성녀 후보들이 사는 봉쇄 수도원의 일상 코미디",
