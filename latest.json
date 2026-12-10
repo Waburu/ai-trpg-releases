@@ -24,12 +24,12 @@
       "id": "guild-voyage",
       "name": "길드, 항해, 판타지",
       "description": "해적 황금기, 세 도시와 바다의 길드",
-      "version": "12.07",
-      "rev": 1796639751,
-      "size": 392757,
+      "version": "12.08",
+      "rev": 1796733698,
+      "size": 393263,
       "characters": 20,
-      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/a496748b1323a2bb6733db30154d7c719c624d11/packs/guild-voyage.json",
-      "notes": "새 월드: 길드, 항해, 판타지\n중심해를 둘러싼 세 도시(케센부르크·칼레바르·드라이젠)와 숨은 해적 섬, 해적의 황금기. 배를 몰고 길드를 세우거나 들어가 명성과 공포를 쌓습니다. 인물 20명, 철마다 열리는 축제와 기념일, 중심해 해도 지도.",
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/dfb983a053fec9b9d904adbce11092903889380b/packs/guild-voyage.json",
+      "notes": "길드, 항해, 판타지: 바다와 항구 장면 묘사 보강\n배 위의 날들도 장면으로 그리고, 바다 장면마다 배 제원표가 끼어들던 것을 줄였습니다. 이 월드는 성인 전용이며 서술 모델은 Gemini나 DeepSeek를 권합니다.",
       "min_app": "0.1.5"
     },
     {
