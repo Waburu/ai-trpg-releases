@@ -45,6 +45,18 @@
       "min_app": "0.1.5"
     },
     {
+      "id": "new-angeles",
+      "name": "뉴 엔젤레스",
+      "description": "캘리포니아 해변 아카데미의 하이틴 드라마",
+      "version": "12.10.8",
+      "rev": 1796908883,
+      "size": 320713,
+      "characters": 37,
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/2ab95cb8a254551a758eed975087375aa4732ef3/packs/new-angeles.json",
+      "notes": "새 월드 뉴 엔젤레스: 캘리포니아 해안 도시의 성인 아카데미에서 보내는 1년, 하이틴 드라마. 교환학생으로 시작.",
+      "min_app": "0.1.5"
+    },
+    {
       "id": "northern-march",
       "name": "북부 변경령",
       "description": "마물의 고개를 지키는 변경백의 영지와 욕망",
