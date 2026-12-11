@@ -106,12 +106,12 @@
   ],
   "patch": {
     "base": "0.1.5",
-    "n": 23,
-    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p23.pck",
-    "sha256": "f7f2d44c0c69271833e5dbce476d866e55ea45157da7758c645fb0cf09e3fba7",
-    "sig": "peRIMjPzA+ddEuWn94XDSPVos7sbH1qAfOmO5WY+j7lim+bKw+Yy3PwtagaJjpaEye5YkHqLem/GkhGqrJ3KAQI7AEUgrrtqx8N04kqwB2kEDyKqljH70dF1V8HtsNKbCeTaaHXz5LmWeXGVLqLy0aPsNrVUP8qK85xzJFbRlqcnhSaQ8erovtGFV7oppywi4/Uep5lpvBCTwhRle1snHIfX8EyB95B+pUhtfV76W/1OyWhBPWhyZLHY+C3v5XBaDtJqfUt1Cat1YpXRy/w5gu52kledJ5P9xwPGIPtkkHokfuC6ocpLtAgiPDJ09FCuMdzMNFYCCKUhI3ZTUG+YHQ==",
-    "size": 4353516,
-    "notes": "- 이야기마다 주사위 판정을 켜고 끌 수 있어요. 새 이야기 설정이나 이야기 메뉴 › 판정에서 바꿔요. 끄면 주사위 없이 이야기 흐름과 능력치로 성패가 정해지고, 판정을 살피는 비용과 기다림도 없어요.",
-    "published_at": "2026-12-11"
+    "n": 24,
+    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p24.pck",
+    "sha256": "8d04c9f0b223eb5e77d2ca60a526bf9aef5949ab0fd2c2ad67a486f84f112cb2",
+    "sig": "2na6YRxzjnOvMnvTIXcSKHgGmyqEYyGNfpemidk2mCkn7kWSkufXHyUkGXbuIXgKRWpIOsqKzQg1+IyB1p9pK2y4EFwkGNPJc24HBtNpjZpnk5oo5gTKMRK519unQgrNMt+rTJ05z0B2sRZGBpMhiCgx8v/r7RJhVIjZv6YOyWvr/kNURGiLo5tcwtjE3sOjovpHJboh2NCD8xu3wknDdx2fqYX+tXbw5Ck1Ktd3gGXnqTRq2V5C35c+JH6X9F7abMmVPRNVsO0o/HrmVhw52hnDkZowzJ4eJ2ew2C11q8vwHBSjCA8KxejRWAgQ8DDewENEoXp5xjWmWEiywEEL+Q==",
+    "size": 5240388,
+    "notes": "- 주사위 판정과 능력치를 없앴어요. 성패는 이야기 흐름과 상황으로 정해지고, 서술 전에 판정을 살피던 비용과 기다림도 없어요. 체력, 부상, 죽음은 그대로예요.\n- 공복과 씻기 수치를 없앴어요. 배고픔이나 지저분함은 이야기에서 상태로 붙고 떨어져요.\n- 소지품의 효과는 쓰면 체력이 바뀌는 것만 남았어요. 소지품 편집에서 소모품으로 바꿀 수 있어요.\n- 동료 기능(합류, 헤어짐, 복귀 예정)을 없앴어요. 함께 다니는 인물은 장면에 있는 인물로 다뤄요. 장면이 바뀌어도 남기고 싶은 인물은 ★을 켜 주세요. 예전 이야기의 동료는 ★로 바뀌어요.\n- 메뉴 › 인물은 [최근 인물] [지난 인물] 두 탭이에요.",
+    "published_at": "2026-12-12"
   }
 }
