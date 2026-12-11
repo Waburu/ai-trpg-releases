@@ -106,12 +106,12 @@
   ],
   "patch": {
     "base": "0.1.5",
-    "n": 21,
-    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p21.pck",
-    "sha256": "689e96b0df6dd3819a643bb2af5426a5a942cc974d9dc65dd156041db76dcd45",
-    "sig": "iHkPjySR4u0ZY9Gh4GOFBqhIegzEMxPKDmVgN+drDOiYiATHlAtwmh4vfJlQVMgFFz25a4O+1H57b2frITtGd4uGgPCDPPyk/a3ojuZ27RjS+Cj4S66nu+qqsoSTEo7dU0SWNsjkXdMTQzAyRmI19G9ZcLMwnG/VRhB9NShTLxN4QXWjI61aIp4pOKUyC5yyqU1AqiQlWHN9qC3cIgpHKt2LRP2uXTUkWuZI2B1zOkwHwATB8xm8jK3er6PfnT3Lh80rdRF3hIP7zbL8NLPGKNcJrp3SgyNOCwwgm0B0oOVySmTXAzTOSi+P/2eQihABdbF6U6wwr1yf4s82mk58ww==",
-    "size": 3518272,
-    "notes": "- 인물 화면의 기억 칸은 이제 정리 때마다 새 일을 한 줄씩 덧붙여요(최근 다섯 줄). 앞의 글이 엉뚱한 해설로 덮이지 않고, 품삯이나 표정 묘사 같은 것은 넣지 않아요.\n- 지난 이야기 기록에 돈, 물건, 약속, 빚을 적지 않아요. 그런 것은 소지금, 소지품, 목표, 달력이 따로 적어요.\n- 서술 모델에게 인물의 속마음과 드러난 감정을 보내지 않아요. 한 턴의 해석이 오래 남아 인물이 시트와 다르게 흔들리던 것을 줄였어요.\n- 인물끼리의 관계가 중간에 잘려 보이던 것을 고쳤어요.\n- 날씨가 바뀌어도 대화 한가운데에 억지로 끼워 넣지 않아요.",
-    "published_at": "2026-11-29"
+    "n": 22,
+    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p22.pck",
+    "sha256": "b3ef29a4206f8a964478bd7f465b4e984df9d328ead710b06c08a1664340be1a",
+    "sig": "5JkmdeL1XaCnUKNxW+AXxeDh77MDP3dYMH0watec+OhKiM1HpmeHj2X5wIrPGFAlpX6u8jqBK37BHJRNC7rGK1GU+cVWPCnehXVyuHtrsz5EqGGNujbgrrV3RAURAc5rwhkVyrjq+2DxbYzW8Qm4Lmk8xzrZr6cEMEOEWck7rmsrq/ttxRQ88UXUUYYGnvI6vG9ExFAtReSwlWkMsiWjgqVV+bvmXHPHpcxeA2jVG1ldX6YYS4kFnIn9amqXal00BUckX5hdfLK3rktcQ+w2RTKbBwgronTApkz5dm8avkWVVdVL6bcxL6enj8fk0oMZCA7nwtOE5gLnsAWPJoE4aQ==",
+    "size": 4330196,
+    "notes": "- 인물과의 관계가 애정·신뢰 대신 우정·사랑·적대 세 가지로 바뀌어요. 친구, 절친, 라이벌, 썸, 짝사랑, 연인, 전 연인, 원수 같은 관계 단계도 생겨요.\n- 선물이나 친절도 그 인물이 반겨야 관계가 올라요. 싫어하는 걸 주면 오히려 나빠질 수 있어요.\n- 고백, 사귀기, 헤어짐 같은 일이 생기면 관계 단계가 바뀌어요.\n- 진행 중인 이야기의 애정·신뢰는 새 관계로 옮겨져요.\n- 모델 목록에 Gemini 4 Carbon을 더하고, Gemini 4 Argon 가격을 지금 값으로 고쳤어요.",
+    "published_at": "2026-12-11"
   }
 }
