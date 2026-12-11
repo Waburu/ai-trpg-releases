@@ -48,12 +48,12 @@
       "id": "new-angeles",
       "name": "뉴 엔젤레스",
       "description": "캘리포니아 해변 아카데미의 하이틴 드라마",
-      "version": "12.10.8",
-      "rev": 1796908883,
-      "size": 320713,
+      "version": "12.11.14",
+      "rev": 1796984384,
+      "size": 351448,
       "characters": 37,
-      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/2ab95cb8a254551a758eed975087375aa4732ef3/packs/new-angeles.json",
-      "notes": "새 월드 뉴 엔젤레스: 캘리포니아 해안 도시의 성인 아카데미에서 보내는 1년, 하이틴 드라마. 교환학생으로 시작.",
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/bbdf3982bb74c7eeb75921c6ae36ce07c94c57d1/packs/new-angeles.json",
+      "notes": "뉴 엔젤레스: 인물 다시 쓰기, 학생 무리 보강\n학생들이 무리로 몰려다니며 없는 사람 얘기를 하고, 쿨한 척하고, 철없는 짓을 저지르도록 무리 아홉 개를 더했어요. 인물 37명을 새 관계(우정·사랑·적대)에 맞춰 다시 썼어요.",
       "min_app": "0.1.5"
     },
     {
