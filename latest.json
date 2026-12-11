@@ -106,12 +106,12 @@
   ],
   "patch": {
     "base": "0.1.5",
-    "n": 22,
-    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p22.pck",
-    "sha256": "b3ef29a4206f8a964478bd7f465b4e984df9d328ead710b06c08a1664340be1a",
-    "sig": "5JkmdeL1XaCnUKNxW+AXxeDh77MDP3dYMH0watec+OhKiM1HpmeHj2X5wIrPGFAlpX6u8jqBK37BHJRNC7rGK1GU+cVWPCnehXVyuHtrsz5EqGGNujbgrrV3RAURAc5rwhkVyrjq+2DxbYzW8Qm4Lmk8xzrZr6cEMEOEWck7rmsrq/ttxRQ88UXUUYYGnvI6vG9ExFAtReSwlWkMsiWjgqVV+bvmXHPHpcxeA2jVG1ldX6YYS4kFnIn9amqXal00BUckX5hdfLK3rktcQ+w2RTKbBwgronTApkz5dm8avkWVVdVL6bcxL6enj8fk0oMZCA7nwtOE5gLnsAWPJoE4aQ==",
-    "size": 4330196,
-    "notes": "- 인물과의 관계가 애정·신뢰 대신 우정·사랑·적대 세 가지로 바뀌어요. 친구, 절친, 라이벌, 썸, 짝사랑, 연인, 전 연인, 원수 같은 관계 단계도 생겨요.\n- 선물이나 친절도 그 인물이 반겨야 관계가 올라요. 싫어하는 걸 주면 오히려 나빠질 수 있어요.\n- 고백, 사귀기, 헤어짐 같은 일이 생기면 관계 단계가 바뀌어요.\n- 진행 중인 이야기의 애정·신뢰는 새 관계로 옮겨져요.\n- 모델 목록에 Gemini 4 Carbon을 더하고, Gemini 4 Argon 가격을 지금 값으로 고쳤어요.",
+    "n": 23,
+    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p23.pck",
+    "sha256": "f7f2d44c0c69271833e5dbce476d866e55ea45157da7758c645fb0cf09e3fba7",
+    "sig": "peRIMjPzA+ddEuWn94XDSPVos7sbH1qAfOmO5WY+j7lim+bKw+Yy3PwtagaJjpaEye5YkHqLem/GkhGqrJ3KAQI7AEUgrrtqx8N04kqwB2kEDyKqljH70dF1V8HtsNKbCeTaaHXz5LmWeXGVLqLy0aPsNrVUP8qK85xzJFbRlqcnhSaQ8erovtGFV7oppywi4/Uep5lpvBCTwhRle1snHIfX8EyB95B+pUhtfV76W/1OyWhBPWhyZLHY+C3v5XBaDtJqfUt1Cat1YpXRy/w5gu52kledJ5P9xwPGIPtkkHokfuC6ocpLtAgiPDJ09FCuMdzMNFYCCKUhI3ZTUG+YHQ==",
+    "size": 4353516,
+    "notes": "- 이야기마다 주사위 판정을 켜고 끌 수 있어요. 새 이야기 설정이나 이야기 메뉴 › 판정에서 바꿔요. 끄면 주사위 없이 이야기 흐름과 능력치로 성패가 정해지고, 판정을 살피는 비용과 기다림도 없어요.",
     "published_at": "2026-12-11"
   }
 }
