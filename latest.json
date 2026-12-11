@@ -48,12 +48,12 @@
       "id": "new-angeles",
       "name": "뉴 엔젤레스",
       "description": "캘리포니아 해변 아카데미의 하이틴 드라마",
-      "version": "12.11.14",
-      "rev": 1796984384,
-      "size": 351448,
+      "version": "12.11.15",
+      "rev": 1796999150,
+      "size": 351486,
       "characters": 37,
-      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/bbdf3982bb74c7eeb75921c6ae36ce07c94c57d1/packs/new-angeles.json",
-      "notes": "뉴 엔젤레스: 인물 다시 쓰기, 학생 무리 보강\n학생들이 무리로 몰려다니며 없는 사람 얘기를 하고, 쿨한 척하고, 철없는 짓을 저지르도록 무리 아홉 개를 더했어요. 인물 37명을 새 관계(우정·사랑·적대)에 맞춰 다시 썼어요.",
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/2d29f9e7ff3da7d0ebec4bf1d0266d5d7b35b23e/packs/new-angeles.json",
+      "notes": "뉴 엔젤레스: 학교 평판 정리\n평판이 학교에서 불리는 꼬리표, 인기, 무리마다 나를 대하는 태도로 바뀌었어요. 무리가 반응하면 그 무리 칸이 생겨요.",
       "min_app": "0.1.5"
     },
     {
