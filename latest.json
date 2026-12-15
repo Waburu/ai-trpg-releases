@@ -48,12 +48,12 @@
       "id": "new-angeles",
       "name": "뉴 엔젤레스",
       "description": "캘리포니아 해변 아카데미의 하이틴 드라마",
-      "version": "12.12",
-      "rev": 1797003855,
-      "size": 348033,
-      "characters": 37,
-      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/691b212af84805d540bf506bd75f1fda25531af5/packs/new-angeles.json",
-      "notes": "기본 프롬프트·한글 출력 개선 정리, 월드팩에서 능력치 뺌\n- 기본 프롬프트의 겹친 줄을 합쳤어요. 턴이 늘 인물의 질문이나 제안으로 끝나지 않게, 서술에서 감정을 직접 써도 되게 바꿨어요.\n- 한글 출력 개선에서 서로 부딪히던 규칙을 고쳤어요.\n- 월드팩에서 능력치와 아이템 효과를 뺐어요. 앱 패치 24와 함께 갱신해 주세요.",
+      "version": "12.16.4",
+      "rev": 1797355050,
+      "size": 326669,
+      "characters": 29,
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/8e1e0aaa51b17328d0f5a799201756042621125e/packs/new-angeles.json",
+      "notes": "뉴 엔젤레스 인물 정리\n\n- 인물 37명을 29명으로 정리했습니다. 교장, 미식축구 코치, 총사감은 시트 대신 세계 설정에 한 줄로 들어갑니다.\n- 새 얼굴: 로렌(매디슨의 오랜 친구), 비앙카(파티광), 캐시디(고스 드러머).\n- 여러 인물의 성격과 관계를 다시 짜서, 인물끼리 엮이는 일이 많아졌습니다.\n- 진행 중인 뉴 엔젤레스 이야기에서 빠지거나 이름이 바뀐 인물(카일, 도미닉, 레이븐 등)은 시트 없이 이름만 남습니다.",
       "min_app": "0.1.5"
     },
     {
