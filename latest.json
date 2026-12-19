@@ -48,12 +48,12 @@
       "id": "new-angeles",
       "name": "뉴 엔젤레스",
       "description": "캘리포니아 해변 아카데미의 하이틴 드라마",
-      "version": "12.19.6",
-      "rev": 1797684420,
-      "size": 350260,
+      "version": "12.19.7",
+      "rev": 1797688757,
+      "size": 350400,
       "characters": 29,
-      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/39ca98320304cb80f9f3e11ce15d35a76c68f15b/packs/new-angeles.json",
-      "notes": "뉴 엔젤레스 사건과 인물\n\n- 인물 비밀을 관계·입장·치명 세 가지로 나눠, 하나씩 드러나요. (앱 패치 25가 필요해요)\n- 조이는 아침 교내 방송 진행자, 니나는 치어 팀 안무 코치(낮)와 다이너(밤)로 바뀌었어요.\n- 파티 놀거리 사건이 생겼어요: 진실 혹은 도전, 병 돌리기, 7분 천국, 나는 해 본 적 없다, 맥주 퐁 토너먼트, 온수 욕조 등.\n- 수업 사건이 생겼어요: 최고점 답안, 압수된 휴대폰, 역사 토론, 실험실 불, 피구, 시험 주간의 각성제, 새 학년 자리표 등.",
+      "url": "https://raw.githubusercontent.com/Waburu/ai-trpg-releases/2191552b146b27319123cb58f5f811a0c2ece3ff/packs/new-angeles.json",
+      "notes": "뉴 엔젤레스 아이비\n\n- 아이비가 소심한 화가로 바뀌었어요. 낮엔 학교 벽화를, 밤엔 미술실 창고에서 돈을 받고 누드 초상화를 그려요.",
       "min_app": "0.1.5"
     },
     {
