@@ -106,12 +106,12 @@
   ],
   "patch": {
     "base": "0.1.5",
-    "n": 25,
-    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p25.pck",
-    "sha256": "3b38620bac88c167d8ee1921407136f233ab93d21c505ac98dfc1d6c72507b0b",
-    "sig": "rJPBSFGUyufGOhWZSdY0HiIZcBZEiJu8Zl1uhywQ/Zdl12mSp/ydffawZHwqFYvixUxQtRMnVRUuHBorYPUKeeqea5g9BU/igU8swWzh6aXZWf3mS5YS+l1CNyAWNChN4BQ0Qrm9y5BFbdXMWpwuq5V/ce12ZG6UM83hoknWZTmnAxyF9l2pmfbdaQlolrInwD9oPYzd/FgV/9N2y5GrQ6K/TMzVnA1AUFYI3wyygkvFYELtgLzFZJ7yNwabeelKQTX4zxF73GD5+HJT0dA0BQAsPAockoV2l59rAMysZPezhC+urlEAIJ+Bhc0JMYWrTzBLSz1yJ8e/FSnghUhFKw==",
-    "size": 5245716,
-    "notes": "- 인물 비밀이 종류별(관계·입장·치명)로 나뉘어요. 이야기에서 한 가지가 드러나도 나머지는 숨은 채로 남고, 인물 화면에는 밝혀진 종류만 보여요.\n- 예전 이야기에서 이미 밝혀진 비밀은 그대로 보여요.",
-    "published_at": "2026-12-19"
+    "n": 26,
+    "url": "https://github.com/Waburu/ai-trpg-releases/releases/download/v0.1.5/patch-0.1.5-p26.pck",
+    "sha256": "20b2518fb41497507148d14d4db7d8da838a1e6afe462565e9209612c8f7fa77",
+    "sig": "EJzui5DCxUxDEXtY369pmbOZzTp6T9j6cBeo9qF6oCuXu6Ur1QOj/SfLEWZ0GAIjpZQwsVmLk1+CD0u8KFJSwbNJsCcRd5f9EuVTELffFhkV3OwVswdGyUNIcRfheJq2lSgYVXCkkOcESvT7+RokeTT5CWfwfwaeiUwLhDqsMyZhbN/Fg7acMRokvZ2twzMaNJzruYEJcSRzv/L38KGpblbntouP6nd0mfxKnpAIrI7l0svKddxI1gtfDrnXGEKe/vdw4dxhXZfWAUIOzbE8rNSNu6EQuR0D8eO5rcSFq9fwW4rJFmTLSlRq4Y7dtO3PO9j9/gvlTzSPcyktGNK6Bg==",
+    "size": 5246084,
+    "notes": "- 모델 목록에 Gemini Helium을 넣었어요. 값은 Argon·Carbon보다 싸고 3.8 Flash보다 비싸요.",
+    "published_at": "2026-12-21"
   }
 }
